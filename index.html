@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doorward — can everyone get in?</title>
+    <meta
+      name="description"
+      content="Doorward is a public, consensus-bound record of accessibility barrier verdicts for web pages. GenLayer validators fetch the page, extract its semantic skeleton, and must agree exactly on the barrier categories before a verdict is sealed on-chain."
+    />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p><strong>Doorward needs JavaScript</strong> to read the on-chain site registry and audit ledger. No data is shown without it, by design.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

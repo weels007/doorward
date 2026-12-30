@@ -1,0 +1,1527 @@
+{
+  "network": "GenLayer StudioNet",
+  "chain_id": 61999,
+  "canonical_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
+  "updated_at": "2026-12-29T15:47:28Z",
+  "runs": {
+    "deploy": {
+      "suite": "deploy",
+      "contract_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
+      "started_at": "2026-12-29T13:33:49Z",
+      "finished_at": "2026-12-29T13:35:11Z",
+      "duration_s": 82.1,
+      "status": "passed",
+      "scenarios": [
+        {
+          "name": "deploy_canonical",
+          "status": "passed",
+          "started_at": "2026-12-29T13:33:49Z",
+          "duration_s": 82.1,
+          "txs": [
+            {
+              "label": "DEPLOY_CANONICAL",
+              "method": "deploy",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x780da64129cc05009db04fb9c2ce04784c87b26a0cd7c70c7e2135932e06e314",
+              "submitted_at": "2026-12-29T13:34:07Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T13:35:08Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        }
+      ],
+      "tx_count": 1,
+      "scenario_count": 1
+    },
+    "smoke": {
+      "suite": "smoke",
+      "contract_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
+      "started_at": "2026-12-29T13:51:19Z",
+      "finished_at": "2026-12-29T14:29:46Z",
+      "duration_s": 2306.9,
+      "status": "passed",
+      "scenarios": [
+        {
+          "name": "smoke_01_register_owner_site_a",
+          "status": "passed",
+          "started_at": "2026-12-29T13:51:22Z",
+          "duration_s": 58.2,
+          "txs": [
+            {
+              "label": "SMOKE_REGISTER_A",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xddf336a6a84ab2852132fb3473d6f8eccc9430da055b3cb8a7921b89b9bedbb5",
+              "submitted_at": "2026-12-29T13:51:35Z",
+              "fee_value_wei": "378523200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T13:52:19Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_02_audit_a_none",
+          "status": "passed",
+          "started_at": "2026-12-29T13:52:20Z",
+          "duration_s": 203.2,
+          "txs": [
+            {
+              "label": "SMOKE_AUDIT_A",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xa33c55a6598927f206c84d84ff3f868d73aa62fead6d71b6bf898686fdcd57bb",
+              "submitted_at": "2026-12-29T13:52:33Z",
+              "fee_value_wei": "388365600033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T13:55:41Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 6,
+              "site_id": 5,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear barrier was found in the audited categories. Images have descriptive alt text or are correctly marked decorative, and every link has descriptive text. Headings start at h1 and never skip a level, and the select has a label while the submit button is named by its text, 'Go'.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html?doorward-smoke=2026-12-29c",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "smoke_03_register_stranger_site_b",
+          "status": "passed",
+          "started_at": "2026-12-29T13:55:43Z",
+          "duration_s": 134.8,
+          "txs": [
+            {
+              "label": "SMOKE_REGISTER_B",
+              "method": "register_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x2d9af0eb2277f2da5ffd25bba3a726c899a94fb2fbc47d8c583c58e9df419f4a",
+              "submitted_at": "2026-12-29T13:55:49Z",
+              "fee_value_wei": "378526800012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T13:57:57Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_04_audit_b_barriers",
+          "status": "passed",
+          "started_at": "2026-12-29T13:57:58Z",
+          "duration_s": 102.4,
+          "txs": [
+            {
+              "label": "SMOKE_AUDIT_B_BARRIERS",
+              "method": "audit_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xbd30898aca8b8ea75f7fe0087b19ff568f1bb976e70f803aad1828aeb93a5725",
+              "submitted_at": "2026-12-29T13:58:12Z",
+              "fee_value_wei": "389564400033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T13:59:38Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 7,
+              "site_id": 6,
+              "audited_by": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "barriers_found": true,
+              "severity": "CRITICAL",
+              "summary": "The page has multiple images with missing alt text (alt=MISSING), non-descriptive link texts (e.g., 'Click here', '-''), and a form control with no label, aria-label, or aria-labelledby. No clear heading structure barrier was found.",
+              "summary_is_advisory": true,
+              "categories": [
+                "form_labels",
+                "image_alt_text",
+                "link_purpose"
+              ],
+              "url": "https://www.w3.org/WAI/demos/bad/before/home.html?doorward-smoke=2026-12-29c",
+              "url_revision": 1,
+              "evidence_fingerprint": "8dc62dd254c67e6ab46569b1eac5a9c45f330e5e8c11e9aa731e7be92bc1d6e1",
+              "images_total": 42,
+              "images_missing_alt": 33,
+              "links_total": 56,
+              "links_empty_text": 7,
+              "headings_total": 1,
+              "controls_total": 1,
+              "controls_unlabelled": 1,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "smoke_05_update_url_b",
+          "status": "passed",
+          "started_at": "2026-12-29T13:59:40Z",
+          "duration_s": 76.3,
+          "txs": [
+            {
+              "label": "SMOKE_UPDATE_B",
+              "method": "update_url",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x64949c198378b67ffc353374ce2d91ff429d055d416fbe7db675213f3893edd7",
+              "submitted_at": "2026-12-29T13:59:46Z",
+              "fee_value_wei": "378520800012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:00:55Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_06_reaudit_b_none_rev2",
+          "status": "passed",
+          "started_at": "2026-12-29T14:00:57Z",
+          "duration_s": 241.2,
+          "txs": [
+            {
+              "label": "SMOKE_AUDIT_B_REV2",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xab7a0ff1b0c7760916062bd35170439006f96d5adc93a3a41ab94672aff2464b",
+              "submitted_at": "2026-12-29T14:02:48Z",
+              "fee_value_wei": "388269600033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:04:54Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 8,
+              "site_id": 6,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear barrier was found in the audited categories. Images have descriptive or decorative alt text, links have meaningful text, headings do not skip levels going deeper, and form controls have a label or submit-button text.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html?doorward-smoke=2026-12-29c",
+              "url_revision": 2,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "smoke_07_register_owner_site_c",
+          "status": "passed",
+          "started_at": "2026-12-29T14:04:58Z",
+          "duration_s": 345,
+          "txs": [
+            {
+              "label": "SMOKE_REGISTER_C",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xb91f3508ce16c9f86e495069fecf73ec41b6e0365860af74d643f7bd2df14d3c",
+              "submitted_at": "2026-12-29T14:05:40Z",
+              "fee_value_wei": "378522000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:10:41Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_08_duplicate_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:10:43Z",
+          "duration_s": 99.7,
+          "txs": [
+            {
+              "label": "SMOKE_DUPLICATE",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x7ddf60cbf24a0ad359cf485e710450998a33ab0f661420e33b642f888ad5dc66",
+              "submitted_at": "2026-12-29T14:10:59Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] duplicate site for this owner and url",
+              "finalized_at": "2026-12-29T14:12:21Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_09_invalid_url_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:12:23Z",
+          "duration_s": 102.5,
+          "txs": [
+            {
+              "label": "SMOKE_PRIVATE_IP",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xeef21fc18554d3b620d2ce70ad34d73a1a88b14051953681427ec181f101cde0",
+              "submitted_at": "2026-12-29T14:12:31Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] url host is not allowed",
+              "finalized_at": "2026-12-29T14:14:03Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_10_non_owner_update_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:14:05Z",
+          "duration_s": 69.5,
+          "txs": [
+            {
+              "label": "SMOKE_UPDATE_BY_STRANGER",
+              "method": "update_url",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x8d697b7e0e6c9b36d08878bc2f03d04f628d9aa4c6d9600cb5677dfc7fb1fa92",
+              "submitted_at": "2026-12-29T14:14:17Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] only the site owner can update the url",
+              "finalized_at": "2026-12-29T14:15:13Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_11_non_owner_pause_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:15:15Z",
+          "duration_s": 205.7,
+          "txs": [
+            {
+              "label": "SMOKE_PAUSE_BY_STRANGER",
+              "method": "set_active",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xd0e4b6ced16697830f76589d64e35de1e63d8743c58a00dfdb0a45f8f016089b",
+              "submitted_at": "2026-12-29T14:15:25Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] only the site owner can pause or resume it",
+              "finalized_at": "2026-12-29T14:18:39Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_12_pause_then_audit_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:18:40Z",
+          "duration_s": 193.4,
+          "txs": [
+            {
+              "label": "SMOKE_PAUSE_A",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xe58185f167db94a7aae7f7bbb97747365c18111bd9d629e8c555e4b085c1524c",
+              "submitted_at": "2026-12-29T14:18:52Z",
+              "fee_value_wei": "378511200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:20:42Z"
+            },
+            {
+              "label": "SMOKE_AUDIT_PAUSED",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xb43d1ac191cce33ba892752d33c146e5a9587e180e14c634b8b7f6179c0fa870",
+              "submitted_at": "2026-12-29T14:20:52Z",
+              "fee_value_wei": "100000000000033882",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] site is paused",
+              "finalized_at": "2026-12-29T14:21:52Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_13_resume_stranger_audit_none",
+          "status": "passed",
+          "started_at": "2026-12-29T14:21:54Z",
+          "duration_s": 228.3,
+          "txs": [
+            {
+              "label": "SMOKE_RESUME_A",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x126abca15b2e9a634cb20cf5ed32a57bce7c95881e80d521ec6024369ef500d0",
+              "submitted_at": "2026-12-29T14:22:01Z",
+              "fee_value_wei": "378511200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:23:35Z"
+            },
+            {
+              "label": "SMOKE_AUDIT_A_BY_STRANGER",
+              "method": "audit_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x9381e323047befe5680c74a535793eca74b54b81e2113094b90392a250aa7484",
+              "submitted_at": "2026-12-29T14:23:49Z",
+              "fee_value_wei": "387864000033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:25:39Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 9,
+              "site_id": 5,
+              "audited_by": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear barrier was found in the audited categories. Images have meaningful alt text or are correctly marked decorative, and every link has descriptive text. Headings never skip a level going deeper, and the select has a label while the Go submit button is named by its text.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html?doorward-smoke=2026-12-29c",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "smoke_14_guard_reads_agree",
+          "status": "passed",
+          "started_at": "2026-12-29T14:25:42Z",
+          "duration_s": 11.9,
+          "txs": [],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "smoke_15_pause_smoke_sites",
+          "status": "passed",
+          "started_at": "2026-12-29T14:25:54Z",
+          "duration_s": 231.9,
+          "txs": [
+            {
+              "label": "SMOKE_FINAL_PAUSE_A",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x61ad944d2114d2f5d3d8bd7e88f883abafe439cfa35cb5d07716424ec2f3ed6e",
+              "submitted_at": "2026-12-29T14:26:07Z",
+              "fee_value_wei": "378511200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:27:23Z"
+            },
+            {
+              "label": "SMOKE_FINAL_PAUSE_B",
+              "method": "set_active",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x6600e7c15df8e6edc6bc53eb3d001fe58a3c68514551727bd60d51af3da27c91",
+              "submitted_at": "2026-12-29T14:27:28Z",
+              "fee_value_wei": "378510000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:28:37Z"
+            },
+            {
+              "label": "SMOKE_FINAL_PAUSE_C",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x238f5f109c6ac62c9be179f17f59469182d91ce2a14374378ee41d8f99cb4e1d",
+              "submitted_at": "2026-12-29T14:28:42Z",
+              "fee_value_wei": "378499200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:29:42Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        }
+      ],
+      "tx_count": 18,
+      "scenario_count": 15
+    },
+    "integration": {
+      "suite": "integration",
+      "contract_address": "0xB59cc6B015ABd0E8eD5c76De2BF9Bd2bEa141a62",
+      "started_at": "2026-12-29T15:28:06Z",
+      "finished_at": "2026-12-29T15:47:14Z",
+      "duration_s": 1148,
+      "status": "passed",
+      "scenarios": [
+        {
+          "name": "test_01_deploy_empty_registry",
+          "status": "passed",
+          "started_at": "2026-12-29T15:28:06Z",
+          "duration_s": 54.1,
+          "txs": [
+            {
+              "label": "DEPLOY",
+              "method": "deploy",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xbd25d303069f2efde2ee7f87b14924086e891b83b239e5eceeb309d62c8fe685",
+              "submitted_at": "2026-12-29T15:28:09Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:28:53Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_02_register_accessible_page_audit_none",
+          "status": "passed",
+          "started_at": "2026-12-29T15:29:00Z",
+          "duration_s": 195.9,
+          "txs": [
+            {
+              "label": "REGISTER_CLEAN",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x3c8dde3b5063d07294d2b2e5b2943ab6ad3e7e0ae61b0de800ec216d59bc3a82",
+              "submitted_at": "2026-12-29T15:29:04Z",
+              "fee_value_wei": "378511200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:30:21Z"
+            },
+            {
+              "label": "AUDIT_CLEAN",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x16060d5c61736ad2ddbdf6821ae689b3bb287900b48de33776755089dd201800",
+              "submitted_at": "2026-12-29T15:30:40Z",
+              "fee_value_wei": "388400400033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:32:14Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 1,
+              "site_id": 1,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear accessibility barrier was found in the audited categories. Images have meaningful alt text or are marked decorative, links have descriptive text, headings do not skip deeper levels, and the form controls are named by a label or submit text.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "test_03_register_inaccessible_page_audit_barriers",
+          "status": "passed",
+          "started_at": "2026-12-29T15:32:16Z",
+          "duration_s": 231.5,
+          "txs": [
+            {
+              "label": "REGISTER_BARRIER",
+              "method": "register_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x80a3690e6f022bf6435415a443db2b351671ddec1843788d9149ef84c20da06b",
+              "submitted_at": "2026-12-29T15:32:26Z",
+              "fee_value_wei": "378516000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:34:35Z"
+            },
+            {
+              "label": "AUDIT_BARRIER",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x60b792022a9af0f5438926eec51fb96548a68147514ac85f232e6a6d497055e5",
+              "submitted_at": "2026-12-29T15:34:48Z",
+              "fee_value_wei": "389481600033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:36:05Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 2,
+              "site_id": 2,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": true,
+              "severity": "CRITICAL",
+              "summary": "Multiple images have alt=MISSING. Numerous links have empty text and aria-label (including \"Click here\" and \"Read More...\"). The select control has neither label nor aria-label.",
+              "summary_is_advisory": true,
+              "categories": [
+                "form_labels",
+                "image_alt_text",
+                "link_purpose"
+              ],
+              "url": "https://www.w3.org/WAI/demos/bad/before/home.html",
+              "url_revision": 1,
+              "evidence_fingerprint": "8dc62dd254c67e6ab46569b1eac5a9c45f330e5e8c11e9aa731e7be92bc1d6e1",
+              "images_total": 42,
+              "images_missing_alt": 33,
+              "links_total": 56,
+              "links_empty_text": 7,
+              "headings_total": 1,
+              "controls_total": 1,
+              "controls_unlabelled": 1,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "test_04_url_update_reaudit_none_rev2_archived",
+          "status": "passed",
+          "started_at": "2026-12-29T15:36:08Z",
+          "duration_s": 151.9,
+          "txs": [
+            {
+              "label": "UPDATE_URL_BARRIER",
+              "method": "update_url",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x0f4f1a0dca8402b88c1a2aeb7df429a3835da3f265c40e7bc50f18c2c8bee82e",
+              "submitted_at": "2026-12-29T15:36:11Z",
+              "fee_value_wei": "378514800012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:36:46Z"
+            },
+            {
+              "label": "AUDIT_AFTER_UPDATE",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x28a34e50c22faf14076ee9d32ceb9823957bd79f47c3515c512110fd9e29fa5d",
+              "submitted_at": "2026-12-29T15:37:02Z",
+              "fee_value_wei": "388592400033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:38:36Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 3,
+              "site_id": 2,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear accessibility barriers were found in the audited categories.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+              "url_revision": 2,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "test_05_stranger_audit_allowed_attributed",
+          "status": "passed",
+          "started_at": "2026-12-29T15:38:39Z",
+          "duration_s": 110.6,
+          "txs": [
+            {
+              "label": "AUDIT_STRANGER",
+              "method": "audit_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xdcb5e6ce327781650078ddeebd6e1baef13b6ecd1affa699aa0a2d5559b74f9d",
+              "submitted_at": "2026-12-29T15:38:53Z",
+              "fee_value_wei": "388248000033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:40:28Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 4,
+              "site_id": 1,
+              "audited_by": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear barrier was found in the audited categories: images have meaningful alt text or are marked decorative, links have descriptive text, headings include an h1 without skipped deeper levels, and form controls are labeled or named by their text.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "test_06_guard_pagination_reads_agree",
+          "status": "passed",
+          "started_at": "2026-12-29T15:40:30Z",
+          "duration_s": 14.7,
+          "txs": [],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_07_concurrent_audits_two_wallets_no_cross_selection",
+          "status": "passed",
+          "started_at": "2026-12-29T15:40:45Z",
+          "duration_s": 389.3,
+          "txs": [
+            {
+              "label": "REGISTER_EXAMPLE",
+              "method": "register_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x83007fdce5325b73ebddfae189ba9db12d34c078e00cfba4b03c38b6bbf982d2",
+              "submitted_at": "2026-12-29T15:40:50Z",
+              "fee_value_wei": "378516000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:43:06Z"
+            },
+            {
+              "label": "AUDIT_CONCURRENT_OWNER",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x4c2cbb08baf1729b910baf90b7cd2f51685ea18a3520152b8b4a26b6e6903e74",
+              "submitted_at": "2026-12-29T15:43:33Z",
+              "fee_value_wei": "388459200033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:47:01Z"
+            },
+            {
+              "label": "AUDIT_CONCURRENT_STRANGER",
+              "method": "audit_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xc016c7810387217824ea416b585850cc6d9533d7d9e02d4b7ae834909b546620",
+              "submitted_at": "2026-12-29T15:43:44Z",
+              "fee_value_wei": "386701200033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:47:10Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        }
+      ],
+      "tx_count": 11,
+      "scenario_count": 7
+    },
+    "e2e": {
+      "suite": "e2e",
+      "contract_address": "0xdEf4cae83d6C65C0E56D2a23E9a2B8ad38501a71",
+      "started_at": "2026-12-29T14:53:36Z",
+      "finished_at": "2026-12-29T15:28:02Z",
+      "duration_s": 2066,
+      "status": "passed",
+      "scenarios": [
+        {
+          "name": "test_01_deploy_register_three_sites_two_owners",
+          "status": "passed",
+          "started_at": "2026-12-29T14:53:36Z",
+          "duration_s": 383.3,
+          "txs": [
+            {
+              "label": "DEPLOY",
+              "method": "deploy",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x30b72626b87f72200b14dd404d3b5e76122128f643584dc50f6f930f08417197",
+              "submitted_at": "2026-12-29T14:53:40Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:54:25Z"
+            },
+            {
+              "label": "REGISTER_1",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xa54c3184a1e68633a10ca77a3ff11bbfded1345875544a016965656997cb87e3",
+              "submitted_at": "2026-12-29T14:54:31Z",
+              "fee_value_wei": "378511200012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:55:31Z"
+            },
+            {
+              "label": "REGISTER_2",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xbad0530cc1293bd3f66a1966f45cb13040a519d601e2b90cae89546d26b76ef7",
+              "submitted_at": "2026-12-29T14:55:39Z",
+              "fee_value_wei": "378516000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:56:48Z"
+            },
+            {
+              "label": "REGISTER_3",
+              "method": "register_site",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xb6b3a742ef0b24a87990d3c8bf93c9d422932cfb3ca565053168b297737ef0f5",
+              "submitted_at": "2026-12-29T14:56:53Z",
+              "fee_value_wei": "378518400012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T14:59:52Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_02_duplicate_registration_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T14:59:59Z",
+          "duration_s": 252.3,
+          "txs": [
+            {
+              "label": "REGISTER_DUPLICATE",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xe8d5bfdb84348f05965a3f574f6f2b698703a17b0034dfc06c13cd574dfc6fb2",
+              "submitted_at": "2026-12-29T15:00:04Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] duplicate site for this owner and url",
+              "finalized_at": "2026-12-29T15:04:10Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_03_invalid_url_private_ip_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:04:11Z",
+          "duration_s": 57.2,
+          "txs": [
+            {
+              "label": "REGISTER_PRIVATE_IP",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xb10a2bb5e7c1f53a0ff99fe313eb8c125e06afce908ba147e98967bffd0a0353",
+              "submitted_at": "2026-12-29T15:04:15Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] url host is not allowed",
+              "finalized_at": "2026-12-29T15:05:07Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_04_invalid_url_credentials_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:05:08Z",
+          "duration_s": 149.2,
+          "txs": [
+            {
+              "label": "REGISTER_CREDENTIALS",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x3f7456f7776ce80e2bf6b56a52fe9d1ebe72f2c3c87678bc9efe9ccdf7c01c54",
+              "submitted_at": "2026-12-29T15:05:28Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] url must not contain credentials",
+              "finalized_at": "2026-12-29T15:07:36Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_05_invalid_url_fragment_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:07:38Z",
+          "duration_s": 44.3,
+          "txs": [
+            {
+              "label": "REGISTER_FRAGMENT",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xece00c940aa73b28e9b9e9e739ee002c2c26c83b9bb398cf1a4e86676c6c3ce0",
+              "submitted_at": "2026-12-29T15:07:43Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] url contains forbidden characters or a fragment",
+              "finalized_at": "2026-12-29T15:08:20Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_06_non_owner_url_update_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:08:22Z",
+          "duration_s": 111.8,
+          "txs": [
+            {
+              "label": "UPDATE_URL_STRANGER",
+              "method": "update_url",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0x04a36d22a6d4ed5be973f6449ff991b055ca32ef82d390603b8de6a449a6c9c6",
+              "submitted_at": "2026-12-29T15:08:30Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] only the site owner can update the url",
+              "finalized_at": "2026-12-29T15:10:12Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_07_non_owner_pause_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:10:14Z",
+          "duration_s": 162.8,
+          "txs": [
+            {
+              "label": "PAUSE_STRANGER",
+              "method": "set_active",
+              "account": "0xE9eE92453E2697e8449a6267f799780536CFc78b",
+              "hash": "0xcc6298e56ea2d8cf3c98e2048e4e06df937f0f450b21f1c3f09c5a40670c2be8",
+              "submitted_at": "2026-12-29T15:10:28Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] only the site owner can pause or resume it",
+              "finalized_at": "2026-12-29T15:12:54Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_08_owner_pause_then_audit_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:12:57Z",
+          "duration_s": 162.9,
+          "txs": [
+            {
+              "label": "PAUSE_OWNER",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xf35d7873fb962ff03bbda2d3a97a380d4ca2ac9203cd5fdf59bc209bade40735",
+              "submitted_at": "2026-12-29T15:13:04Z",
+              "fee_value_wei": "378498000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:14:18Z"
+            },
+            {
+              "label": "AUDIT_PAUSED",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x3844e35465c2e12a40f41155640273b797e30e53be4865d97ffa6b5590c4f843",
+              "submitted_at": "2026-12-29T15:14:51Z",
+              "fee_value_wei": "100000000000033882",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] site is paused",
+              "finalized_at": "2026-12-29T15:15:38Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_09_resume_then_audit_none",
+          "status": "passed",
+          "started_at": "2026-12-29T15:15:40Z",
+          "duration_s": 319.6,
+          "txs": [
+            {
+              "label": "RESUME_OWNER",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x115209a29c40334650b7ab7a5bbb69ee3dab178d0dd65a7e8d326d96a2bb0d4e",
+              "submitted_at": "2026-12-29T15:15:49Z",
+              "fee_value_wei": "378498000012941",
+              "expected": "success",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:17:02Z"
+            },
+            {
+              "label": "AUDIT_AFTER_RESUME",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xcd3cf3b662c34297942f559428624f4120809c9440e26198028976fae80fc74d",
+              "submitted_at": "2026-12-29T15:17:48Z",
+              "fee_value_wei": "388381200033882",
+              "expected": "audit",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "SUCCESS",
+              "reason": "",
+              "finalized_at": "2026-12-29T15:20:56Z"
+            }
+          ],
+          "audits": [
+            {
+              "audit_id": 1,
+              "site_id": 1,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear accessibility barriers were found in the audited categories based on the provided page skeleton. All images have descriptive alt text or are marked as decorative, all links have clear text descriptions, heading levels follow a logical hierarchy, and form controls are properly labeled.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "test_10_unknown_ids_views_error_writes_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:20:59Z",
+          "duration_s": 198.9,
+          "txs": [
+            {
+              "label": "AUDIT_UNKNOWN",
+              "method": "audit_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xe3717d72e8ac309e8ad58d572783d1e5adf89df1d209c61617d6f206192416a7",
+              "submitted_at": "2026-12-29T15:21:07Z",
+              "fee_value_wei": "100000000000033882",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] site not found",
+              "finalized_at": "2026-12-29T15:22:41Z"
+            },
+            {
+              "label": "PAUSE_UNKNOWN",
+              "method": "set_active",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xdafd59c5a9e08ca8e4073995512c2927f2f24e3798b07b44b60d5d4ea3fc9862",
+              "submitted_at": "2026-12-29T15:22:46Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] site not found",
+              "finalized_at": "2026-12-29T15:23:30Z"
+            },
+            {
+              "label": "UPDATE_UNKNOWN",
+              "method": "update_url",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x2f1ec183ce2a3684fe8abbb1e95526e256f3d8780c43ec679a22ef9ae7e9673a",
+              "submitted_at": "2026-12-29T15:23:36Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] site not found",
+              "finalized_at": "2026-12-29T15:24:18Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_11_empty_name_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:24:18Z",
+          "duration_s": 39.8,
+          "txs": [
+            {
+              "label": "REGISTER_EMPTY_NAME",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x47560a0d18cbdfadd401a9b95f1e746a194a8585a69de4fc802c7a950784e98c",
+              "submitted_at": "2026-12-29T15:24:22Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] name is required",
+              "finalized_at": "2026-12-29T15:24:57Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_12_overlong_name_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:24:58Z",
+          "duration_s": 98.9,
+          "txs": [
+            {
+              "label": "REGISTER_LONG_NAME",
+              "method": "register_site",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0x6e2a169da8208d650dff944c3ca7e1f6ca714bdeb64ed0a7bfcc3a03bd46c0f5",
+              "submitted_at": "2026-12-29T15:25:02Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] name is too long",
+              "finalized_at": "2026-12-29T15:26:35Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_13_identical_url_update_refused",
+          "status": "passed",
+          "started_at": "2026-12-29T15:26:37Z",
+          "duration_s": 69.6,
+          "txs": [
+            {
+              "label": "UPDATE_IDENTICAL",
+              "method": "update_url",
+              "account": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "hash": "0xab7bd0d1a30e504879de71ec50dd25a56c13f0e35acce9fc1431d582ef4aaf6c",
+              "submitted_at": "2026-12-29T15:26:46Z",
+              "fee_value_wei": "100000000000012941",
+              "expected": "refused",
+              "decided_status": "ACCEPTED",
+              "final_status": "FINALIZED",
+              "execution": "ERROR",
+              "reason": "[EXPECTED] new url is identical to the current url",
+              "finalized_at": "2026-12-29T15:27:45Z"
+            }
+          ],
+          "audits": [],
+          "notes": []
+        },
+        {
+          "name": "test_14_registry_pagination_counts_views_agree",
+          "status": "passed",
+          "started_at": "2026-12-29T15:27:46Z",
+          "duration_s": 15.4,
+          "txs": [],
+          "audits": [],
+          "notes": []
+        }
+      ],
+      "tx_count": 20,
+      "scenario_count": 14
+    },
+    "site_smoke": {
+      "suite": "site_smoke",
+      "site": "http://localhost:4173",
+      "contract_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
+      "started_at": "2026-12-29T15:47:23Z",
+      "finished_at": "2026-12-29T15:47:28Z",
+      "duration_s": 4.9,
+      "status": "passed",
+      "scenario_count": 1,
+      "tx_count": 0,
+      "scenarios": [
+        {
+          "name": "site_smoke_routes_bundle_rpc_agree",
+          "status": "passed",
+          "txs": [],
+          "audits": [
+            {
+              "audit_id": 1,
+              "site_id": 1,
+              "audited_by": "0x4192Df1FfeB46dBA048c545194ECCd0AaDA43d3b",
+              "barriers_found": false,
+              "severity": "NONE",
+              "summary": "No clear accessibility barriers were found in the audited categories based on the provided page skeleton. All images have proper alt text or are marked as decorative, link purposes are discernible from their text, the heading structure is sequential without skipped levels, and form controls have associated labels.",
+              "summary_is_advisory": true,
+              "categories": [],
+              "url": "https://www.w3.org/WAI/demos/bad/after/home.html",
+              "url_revision": 1,
+              "evidence_fingerprint": "9a497fce12c149faeed5af358f0178ee29505a0802dfcfa8d653adca309ccbf4",
+              "images_total": 9,
+              "images_missing_alt": 0,
+              "links_total": 58,
+              "links_empty_text": 0,
+              "headings_total": 9,
+              "controls_total": 2,
+              "controls_unlabelled": 0,
+              "html_tag_present": false,
+              "has_lang": false,
+              "has_title": false
+            }
+          ],
+          "notes": [
+            "GET /: status 200",
+            "page title: shell names Doorward",
+            "GET ./favicon.svg: status 200",
+            "GET ./assets/index-pOHieQ7E.js: status 200",
+            "GET ./assets/index-DO4ES_jn.css: status 200",
+            "GET /favicon.svg: status 200",
+            "bundle contains canonical address: 0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
+            "bundle has no mock text: no mock/sample/lorem text",
+            "RPC counts: 7 sites, 9 audits",
+            "RPC get_site(1): #1 CityLights accessible demo (W3C WAI) 2026-12-29 13:35 UTC https://www.w3.org/WAI/demos/bad/after/home.html audits=1",
+            "RPC get_latest_audit(1): audit #1 severity NONE",
+            "RPC audit by ID agrees with latest: audit #1",
+            "RPC sites range covers registry page: 7 of 7 sites on first page",
+            "RPC audits range covers ledger page: 9 of 9 audits on first page"
+          ]
+        }
+      ],
+      "rpc_counts": {
+        "sites": 7,
+        "audits": 9
+      }
+    }
+  },
+  "counts": {
+    "deploy": {
+      "scenarios": 1,
+      "txs": 1,
+      "status": "passed",
+      "duration_s": 82.1
+    },
+    "smoke": {
+      "scenarios": 15,
+      "txs": 18,
+      "status": "passed",
+      "duration_s": 2306.9
+    },
+    "integration": {
+      "scenarios": 7,
+      "txs": 11,
+      "status": "passed",
+      "duration_s": 1148
+    },
+    "e2e": {
+      "scenarios": 14,
+      "txs": 20,
+      "status": "passed",
+      "duration_s": 2066
+    },
+    "site_smoke": {
+      "scenarios": 1,
+      "txs": 0,
+      "status": "passed",
+      "duration_s": 4.9
+    },
+    "total_txs": 50
+  },
+  "by_contract": {
+    "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75": {
+      "canonical": true,
+      "suites": [
+        "deploy",
+        "smoke",
+        "site_smoke"
+      ],
+      "tx_count": 19,
+      "scenario_count": 17,
+      "tx_hashes": [
+        "0x780da64129cc05009db04fb9c2ce04784c87b26a0cd7c70c7e2135932e06e314",
+        "0xddf336a6a84ab2852132fb3473d6f8eccc9430da055b3cb8a7921b89b9bedbb5",
+        "0xa33c55a6598927f206c84d84ff3f868d73aa62fead6d71b6bf898686fdcd57bb",
+        "0x2d9af0eb2277f2da5ffd25bba3a726c899a94fb2fbc47d8c583c58e9df419f4a",
+        "0xbd30898aca8b8ea75f7fe0087b19ff568f1bb976e70f803aad1828aeb93a5725",
+        "0x64949c198378b67ffc353374ce2d91ff429d055d416fbe7db675213f3893edd7",
+        "0xab7a0ff1b0c7760916062bd35170439006f96d5adc93a3a41ab94672aff2464b",
+        "0xb91f3508ce16c9f86e495069fecf73ec41b6e0365860af74d643f7bd2df14d3c",
+        "0x7ddf60cbf24a0ad359cf485e710450998a33ab0f661420e33b642f888ad5dc66",
+        "0xeef21fc18554d3b620d2ce70ad34d73a1a88b14051953681427ec181f101cde0",
+        "0x8d697b7e0e6c9b36d08878bc2f03d04f628d9aa4c6d9600cb5677dfc7fb1fa92",
+        "0xd0e4b6ced16697830f76589d64e35de1e63d8743c58a00dfdb0a45f8f016089b",
+        "0xe58185f167db94a7aae7f7bbb97747365c18111bd9d629e8c555e4b085c1524c",
+        "0xb43d1ac191cce33ba892752d33c146e5a9587e180e14c634b8b7f6179c0fa870",
+        "0x126abca15b2e9a634cb20cf5ed32a57bce7c95881e80d521ec6024369ef500d0",
+        "0x9381e323047befe5680c74a535793eca74b54b81e2113094b90392a250aa7484",
+        "0x61ad944d2114d2f5d3d8bd7e88f883abafe439cfa35cb5d07716424ec2f3ed6e",
+        "0x6600e7c15df8e6edc6bc53eb3d001fe58a3c68514551727bd60d51af3da27c91",
+        "0x238f5f109c6ac62c9be179f17f59469182d91ce2a14374378ee41d8f99cb4e1d"
+      ]
+    },
+    "0xB59cc6B015ABd0E8eD5c76De2BF9Bd2bEa141a62": {
+      "canonical": false,
+      "suites": [
+        "integration"
+      ],
+      "tx_count": 11,
+      "scenario_count": 7,
+      "tx_hashes": [
+        "0xbd25d303069f2efde2ee7f87b14924086e891b83b239e5eceeb309d62c8fe685",
+        "0x3c8dde3b5063d07294d2b2e5b2943ab6ad3e7e0ae61b0de800ec216d59bc3a82",
+        "0x16060d5c61736ad2ddbdf6821ae689b3bb287900b48de33776755089dd201800",
+        "0x80a3690e6f022bf6435415a443db2b351671ddec1843788d9149ef84c20da06b",
+        "0x60b792022a9af0f5438926eec51fb96548a68147514ac85f232e6a6d497055e5",
+        "0x0f4f1a0dca8402b88c1a2aeb7df429a3835da3f265c40e7bc50f18c2c8bee82e",
+        "0x28a34e50c22faf14076ee9d32ceb9823957bd79f47c3515c512110fd9e29fa5d",
+        "0xdcb5e6ce327781650078ddeebd6e1baef13b6ecd1affa699aa0a2d5559b74f9d",
+        "0x83007fdce5325b73ebddfae189ba9db12d34c078e00cfba4b03c38b6bbf982d2",
+        "0x4c2cbb08baf1729b910baf90b7cd2f51685ea18a3520152b8b4a26b6e6903e74",
+        "0xc016c7810387217824ea416b585850cc6d9533d7d9e02d4b7ae834909b546620"
+      ]
+    },
+    "0xdEf4cae83d6C65C0E56D2a23E9a2B8ad38501a71": {
+      "canonical": false,
+      "suites": [
+        "e2e"
+      ],
+      "tx_count": 20,
+      "scenario_count": 14,
+      "tx_hashes": [
+        "0x30b72626b87f72200b14dd404d3b5e76122128f643584dc50f6f930f08417197",
+        "0xa54c3184a1e68633a10ca77a3ff11bbfded1345875544a016965656997cb87e3",
+        "0xbad0530cc1293bd3f66a1966f45cb13040a519d601e2b90cae89546d26b76ef7",
+        "0xb6b3a742ef0b24a87990d3c8bf93c9d422932cfb3ca565053168b297737ef0f5",
+        "0xe8d5bfdb84348f05965a3f574f6f2b698703a17b0034dfc06c13cd574dfc6fb2",
+        "0xb10a2bb5e7c1f53a0ff99fe313eb8c125e06afce908ba147e98967bffd0a0353",
+        "0x3f7456f7776ce80e2bf6b56a52fe9d1ebe72f2c3c87678bc9efe9ccdf7c01c54",
+        "0xece00c940aa73b28e9b9e9e739ee002c2c26c83b9bb398cf1a4e86676c6c3ce0",
+        "0x04a36d22a6d4ed5be973f6449ff991b055ca32ef82d390603b8de6a449a6c9c6",
+        "0xcc6298e56ea2d8cf3c98e2048e4e06df937f0f450b21f1c3f09c5a40670c2be8",
+        "0xf35d7873fb962ff03bbda2d3a97a380d4ca2ac9203cd5fdf59bc209bade40735",
+        "0x3844e35465c2e12a40f41155640273b797e30e53be4865d97ffa6b5590c4f843",
+        "0x115209a29c40334650b7ab7a5bbb69ee3dab178d0dd65a7e8d326d96a2bb0d4e",
+        "0xcd3cf3b662c34297942f559428624f4120809c9440e26198028976fae80fc74d",
+        "0xe3717d72e8ac309e8ad58d572783d1e5adf89df1d209c61617d6f206192416a7",
+        "0xdafd59c5a9e08ca8e4073995512c2927f2f24e3798b07b44b60d5d4ea3fc9862",
+        "0x2f1ec183ce2a3684fe8abbb1e95526e256f3d8780c43ec679a22ef9ae7e9673a",
+        "0x47560a0d18cbdfadd401a9b95f1e746a194a8585a69de4fc802c7a950784e98c",
+        "0x6e2a169da8208d650dff944c3ca7e1f6ca714bdeb64ed0a7bfcc3a03bd46c0f5",
+        "0xab7bd0d1a30e504879de71ec50dd25a56c13f0e35acce9fc1431d582ef4aaf6c"
+      ]
+    }
+  }
+}
