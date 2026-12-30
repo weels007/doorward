@@ -2,7 +2,7 @@
   "network": "GenLayer StudioNet",
   "chain_id": 61999,
   "canonical_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
-  "updated_at": "2026-12-30T02:36:24Z",
+  "updated_at": "2026-12-30T02:37:55Z",
   "runs": {
     "deploy": {
       "suite": "deploy",
@@ -1347,9 +1347,9 @@
       "suite": "site_smoke",
       "site": "https://doorward.vercel.app",
       "contract_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
-      "started_at": "2026-12-30T02:36:17Z",
-      "finished_at": "2026-12-30T02:36:24Z",
-      "duration_s": 7.2,
+      "started_at": "2026-12-30T02:37:44Z",
+      "finished_at": "2026-12-30T02:37:55Z",
+      "duration_s": 10.8,
       "status": "passed",
       "scenario_count": 1,
       "tx_count": 0,
@@ -1387,8 +1387,8 @@
             "GET /: status 200",
             "page title: shell names Doorward",
             "GET ./favicon.svg: status 200",
-            "GET ./assets/index-pOHieQ7E.js: status 200",
-            "GET ./assets/index-DO4ES_jn.css: status 200",
+            "GET ./assets/index-TCH_eioQ.js: status 200",
+            "GET ./assets/index-CsagAHzu.css: status 200",
             "GET /favicon.svg: status 200",
             "bundle contains canonical address: 0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
             "bundle has no mock text: no mock/sample/lorem text",
@@ -1436,7 +1436,7 @@
       "scenarios": 1,
       "txs": 0,
       "status": "passed",
-      "duration_s": 7.2
+      "duration_s": 10.8
     },
     "total_txs": 50
   },
