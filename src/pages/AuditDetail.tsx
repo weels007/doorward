@@ -2,7 +2,7 @@ import { AuditCard, CategoryChips, SeverityBadge } from "../components/Records";
 import { CopyButton, EmptyState, ErrorState, LoadingState } from "../components/States";
 import { useAuditDetail } from "../hooks/useRegistry";
 import { CATEGORY_WCAG, categoryLabel } from "../lib/format";
-import { normalizeCategories, parsePositiveId } from "../lib/rules";
+import { auditDateLabel, normalizeCategories, parsePositiveId } from "../lib/rules";
 import { href, siteHref } from "../lib/router";
 
 export function AuditDetailPage({ id }: { id: string }) {
@@ -97,6 +97,8 @@ export function AuditDetailPage({ id }: { id: string }) {
             {audit.evidence_fingerprint}{" "}
             <CopyButton text={audit.evidence_fingerprint} label="Copy fingerprint" />
           </dd>
+          <dt>Audit date</dt>
+          <dd>{auditDateLabel(audit)}</dd>
           <dt>Audited by</dt>
           <dd className="mono break">{audit.audited_by}</dd>
           <dt>Document</dt>

@@ -2,7 +2,7 @@
  * text, never colour alone. */
 
 import { categoryLabel, shortHex } from "../lib/format";
-import { normalizeCategories } from "../lib/rules";
+import { auditDateLabel, normalizeCategories, siteVerdictBadge } from "../lib/rules";
 import { auditHref, siteHref } from "../lib/router";
 import type { Audit, Severity, Site } from "../lib/types";
 import { CopyButton } from "./States";
@@ -20,6 +20,23 @@ export function SeverityBadge({ severity }: { severity: Severity }) {
     <span className={`badge badge-${severity.toLowerCase()}`}>
       <span aria-hidden="true">{severity === "NONE" ? "●" : "▲"}</span> {label} ({severity})
     </span>
+  );
+}
+
+export function NotAuditedBadge() {
+  return (
+    <span className="badge badge-unaudited">
+      <span aria-hidden="true">○</span> Not audited yet
+    </span>
+  );
+}
+
+export function SiteVerdictBadgeView({ site }: { site: Site }) {
+  const badge = siteVerdictBadge(site);
+  return badge.kind === "unaudited" ? (
+    <NotAuditedBadge />
+  ) : (
+    <SeverityBadge severity={badge.severity} />
   );
 }
 
@@ -48,7 +65,7 @@ export function SiteCard({ site }: { site: Site }) {
             #{site.id} {site.name}
           </a>
         </h3>
-        <SeverityBadge severity={site.audits > 0 ? site.last_severity : "NONE"} />
+        <SiteVerdictBadgeView site={site} />
       </header>
       <p className="mono small break">
         <a href={site.url} target="_blank" rel="noopener noreferrer">
@@ -101,6 +118,7 @@ export function AuditCard({ audit }: { audit: Audit }) {
           ? ` · lang ${audit.has_lang ? "present" : "missing"} · title ${audit.has_title ? "present" : "missing"}`
           : " · document element not in fetched markup"}
       </p>
+      <p className="small">Audit date: {auditDateLabel(audit)}</p>
       <p className="small mono break">
         evidence {shortHex(audit.evidence_fingerprint, 12, 8)}{" "}
         <CopyButton text={audit.evidence_fingerprint} label="Copy fingerprint" />

@@ -5,7 +5,7 @@
  * The contract remains the authority and re-validates everything on-chain.
  */
 
-import { isSameAddress, normalizeSpace } from "./format.ts";
+import { formatDateUtc, isSameAddress, normalizeSpace } from "./format.ts";
 import type { Audit, Site } from "./types.ts";
 
 export const LIMITS = {
@@ -227,6 +227,73 @@ export function lookupSites(sites: Site[], query: string): Site[] {
     if (!q.includes("/") && (host === qHost || host.endsWith("." + qHost))) return true;
     return site.name.toLowerCase().includes(q);
   });
+}
+
+// --- Honest verdict presentation ------------------------------------------
+/**
+ * A site with no audits has NO verdict. It must never render as severity
+ * NONE ("No clear barriers") — absence of an audit is not a passing audit.
+ */
+export type SiteVerdictBadge =
+  | { kind: "unaudited"; label: "Not audited yet" }
+  | { kind: "severity"; severity: Site["last_severity"] };
+
+export function siteVerdictBadge(site: Pick<Site, "audits" | "last_severity">): SiteVerdictBadge {
+  if (!site.audits || site.audits <= 0) return { kind: "unaudited", label: "Not audited yet" };
+  return { kind: "severity", severity: site.last_severity };
+}
+
+/**
+ * Audit date label. The contract record carries no timestamp field today,
+ * so this never invents one: a real date field, if the record ever has
+ * one, is shown as an unambiguous UTC date; otherwise the absence is
+ * stated plainly instead of implying a date.
+ */
+export function auditDateLabel(audit: Audit): string {
+  const raw = audit.audited_at ?? audit.created_at ?? audit.timestamp ?? audit.date;
+  if (raw === undefined || raw === null || raw === "") {
+    return "date not recorded on-chain";
+  }
+  const label = formatDateUtc(raw);
+  return label === "date unknown" ? "date not recorded on-chain" : label;
+}
+
+/**
+ * Verdict lookup accepts a numeric audit ID ("7" or "#7") as well as a
+ * URL/host/name site search. Returns the audit ID to look up, or null
+ * when the query is a site search.
+ */
+export function lookupAuditId(query: string): number | null {
+  const q = query.trim().replace(/^#/, "");
+  return parsePositiveId(q);
+}
+
+export function findAuditByLookupId(audits: Audit[], query: string): Audit | null {
+  const id = lookupAuditId(query);
+  if (id === null) return null;
+  return audits.find((a) => Number(a.audit_id) === id) ?? null;
+}
+
+/**
+ * Which nav item is current for a route. Unknown (404) routes highlight
+ * nothing; detail pages highlight their parent section.
+ */
+export function navActiveName(routeName: string): string | null {
+  switch (routeName) {
+    case "landing":
+    case "registry":
+    case "ledger":
+    case "register":
+    case "lookup":
+    case "consensus":
+      return routeName;
+    case "site":
+      return "registry";
+    case "audit":
+      return "ledger";
+    default:
+      return null;
+  }
 }
 
 // --- Transaction correlation ----------------------------------------------

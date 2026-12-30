@@ -48,6 +48,11 @@ export interface Audit {
   headings_total: number;
   controls_total: number;
   controls_unlabelled: number;
+  /** Not stored by the current contract; present only if a future record carries it. */
+  audited_at?: string | number;
+  created_at?: string | number;
+  timestamp?: string | number;
+  date?: string | number;
   html_tag_present: boolean;
   has_lang: boolean;
   has_title: boolean;

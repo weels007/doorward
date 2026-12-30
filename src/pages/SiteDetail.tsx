@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { AuditCard, CategoryChips, SeverityBadge } from "../components/Records";
+import { AuditCard, CategoryChips, SiteVerdictBadgeView } from "../components/Records";
 import { CopyButton, EmptyState, ErrorState, LoadingState } from "../components/States";
 import { TxPanel, useTxRunner } from "../components/TxPanel";
 import { useSiteDetail } from "../hooks/useRegistry";
@@ -201,11 +201,7 @@ export function SiteDetailPage({ id }: { id: string }) {
         </a>
       </p>
       <p>
-        {site.audits > 0 ? (
-          <SeverityBadge severity={site.last_severity} />
-        ) : (
-          <span className="badge badge-none">Not audited yet</span>
-        )}{" "}
+        <SiteVerdictBadgeView site={site} />{" "}
         <span className="small">
           {site.active ? "Active" : "Paused by owner"} · {site.audits} audit
           {site.audits === 1 ? "" : "s"} · URL revision {site.url_revision}

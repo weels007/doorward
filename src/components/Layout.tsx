@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { useWallet } from "../hooks/useWallet";
 import { CONTRACT_ADDRESS, DEPLOYMENT_LABEL, IS_DEPLOYED } from "../lib/genlayer";
 import { href, type Route } from "../lib/router";
+import { navActiveName } from "../lib/rules";
 import { explorerAddress } from "../lib/wallet";
 import { ConnectButton } from "./ConnectButton";
 import { DoorMark } from "./DoorMark";
@@ -20,6 +21,7 @@ const NAV: Array<[Route["name"], string, string]> = [
 
 export function Layout({ route, children }: { route: Route; children: ReactNode }) {
   const wallet = useWallet();
+  const activeNav = navActiveName(route.name);
   return (
     <div className="shell">
       <a className="skip-link" href="#main">
@@ -42,8 +44,8 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
               <li key={name}>
                 <a
                   href={href(path)}
-                  aria-current={route.name === name ? "page" : undefined}
-                  className={route.name === name ? "is-current" : undefined}
+                  aria-current={activeNav === name ? "page" : undefined}
+                  className={activeNav === name ? "is-current" : undefined}
                 >
                   {label}
                 </a>

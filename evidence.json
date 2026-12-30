@@ -2,7 +2,7 @@
   "network": "GenLayer StudioNet",
   "chain_id": 61999,
   "canonical_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
-  "updated_at": "2026-12-29T15:47:28Z",
+  "updated_at": "2026-12-30T02:36:24Z",
   "runs": {
     "deploy": {
       "suite": "deploy",
@@ -1345,11 +1345,11 @@
     },
     "site_smoke": {
       "suite": "site_smoke",
-      "site": "http://localhost:4173",
+      "site": "https://doorward.vercel.app",
       "contract_address": "0xB5c552214FbA4C9C5EA8eB1D0A858aEBBd7c3e75",
-      "started_at": "2026-12-29T15:47:23Z",
-      "finished_at": "2026-12-29T15:47:28Z",
-      "duration_s": 4.9,
+      "started_at": "2026-12-30T02:36:17Z",
+      "finished_at": "2026-12-30T02:36:24Z",
+      "duration_s": 7.2,
       "status": "passed",
       "scenario_count": 1,
       "tx_count": 0,
@@ -1436,7 +1436,7 @@
       "scenarios": 1,
       "txs": 0,
       "status": "passed",
-      "duration_s": 4.9
+      "duration_s": 7.2
     },
     "total_txs": 50
   },

@@ -81,7 +81,7 @@ https://doorward.vercel.app/
 ## Testing summary
 
 genvm-lint clean (17 methods); direct 86 passed; adversarial 56
-passed; frontend rule tests 18 passed; typecheck and production build
+passed; frontend rule tests 22 passed; typecheck and production build
 clean. Live on StudioNet (every tx ACCEPTED -> FINALIZED, hashes in
 evidence.json, canonical kept separate from fresh-deploy): integration
 7/7 scenarios / 11 tx (accessible page NONE, inaccessible page

@@ -253,6 +253,7 @@ a:hover { color: var(--ink); }
   white-space: nowrap;
 }
 .badge-none { color: var(--none); border-color: var(--none); }
+.badge-unaudited { color: var(--ink); border-color: var(--ink); border-style: dashed; background: transparent; }
 .badge-minor { color: var(--minor); border-color: var(--minor); background: #fff6dd; }
 .badge-serious { color: var(--serious); border-color: var(--serious); background: #ffeee1; }
 .badge-critical { color: #ffffff; border-color: var(--critical); background: var(--critical); }

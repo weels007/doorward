@@ -122,7 +122,7 @@ transaction hash, decided/final status, and sealed audit.
 
 **Recorded results (2026-12-29, `evidence.json`):** genvm-lint clean
 (17 methods: 13 view, 4 write); direct 86 passed; adversarial 56 passed;
-frontend rule tests 18 passed; typecheck + production build clean.
+frontend rule tests 22 passed; typecheck + production build clean.
 Live on StudioNet, every transaction ACCEPTED -> FINALIZED:
 integration 7/7 scenarios, 11 tx on a fresh deploy
 (`0xB59cc6B015ABd0E8eD5c76De2BF9Bd2bEa141a62`) — accessible page NONE,

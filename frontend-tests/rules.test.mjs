@@ -10,7 +10,12 @@ import {
   extractAuditIdFromReceipt,
   filterAudits,
   filterSites,
+  auditDateLabel,
+  findAuditByLookupId,
+  lookupAuditId,
   lookupSites,
+  navActiveName,
+  siteVerdictBadge,
   normalizeCategories,
   parseContractJson,
   parsePositiveId,
@@ -204,6 +209,40 @@ await check("formatting helpers", () => {
   assert.equal(shortHex("0x1234567890abcdef"), "0x1234…cdef");
   assert.equal(formatDateUtc("2026-11-07T04:12:00Z"), "7 Nov 2026, 04:12 UTC");
   assert.equal(formatDateUtc("garbage"), "date unknown");
+});
+
+await check("unaudited site never renders as NONE verdict", () => {
+  assert.deepEqual(siteVerdictBadge({ audits: 0, last_severity: "NONE" }),
+    { kind: "unaudited", label: "Not audited yet" });
+  assert.deepEqual(siteVerdictBadge({ audits: 2, last_severity: "NONE" }),
+    { kind: "severity", severity: "NONE" });
+  assert.deepEqual(siteVerdictBadge({ audits: 1, last_severity: "CRITICAL" }),
+    { kind: "severity", severity: "CRITICAL" });
+});
+
+await check("audit date label is UTC or honestly absent", () => {
+  assert.equal(auditDateLabel({ audited_at: "2026-12-29T04:12:00Z" }), "29 Dec 2026, 04:12 UTC");
+  assert.equal(auditDateLabel({}), "date not recorded on-chain");
+  assert.equal(auditDateLabel({ audited_at: "garbage" }), "date not recorded on-chain");
+});
+
+await check("lookup accepts numeric audit ID, honest not-found", () => {
+  assert.equal(lookupAuditId("7"), 7);
+  assert.equal(lookupAuditId("#7"), 7);
+  assert.equal(lookupAuditId(" 7 "), 7);
+  assert.equal(lookupAuditId("w3.org"), null);
+  assert.equal(lookupAuditId("0"), null);
+  assert.equal(findAuditByLookupId(audits, "2").audit_id, 2);
+  assert.equal(findAuditByLookupId(audits, "7"), null);
+  assert.equal(findAuditByLookupId(audits, "w3.org"), null);
+});
+
+await check("nav active state clears on unknown routes", () => {
+  assert.equal(navActiveName("notfound"), null);
+  assert.equal(navActiveName("consensus"), "consensus");
+  assert.equal(navActiveName("site"), "registry");
+  assert.equal(navActiveName("audit"), "ledger");
+  assert.equal(navActiveName("landing"), "landing");
 });
 
 console.log(`\n${passed} frontend rule tests passed`);
