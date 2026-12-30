@@ -1,10 +1,15 @@
 name: CI
+
 on:
   push:
     branches: [main]
   pull_request:
+    branches: [main]
+  workflow_dispatch:
+
 jobs:
   lint-contract:
+    name: Lint Contract
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -13,8 +18,12 @@ jobs:
           python-version: "3.12"
       - run: pip install genvm-linter==0.12.0rc1
       - run: genvm-lint check contracts/doorward.py
+
   test-direct:
+    name: Direct Mode Tests
     runs-on: ubuntu-latest
+    env:
+      GENVM_VERSION: v0.6.0-rc14
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,8 +31,12 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: GENVM_VERSION=v0.6.0-rc14 python -m pytest tests/direct/ -q
+
   test-adversarial:
+    name: Adversarial Tests
     runs-on: ubuntu-latest
+    env:
+      GENVM_VERSION: v0.6.0-rc14
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,14 +44,24 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: GENVM_VERSION=v0.6.0-rc14 python -m pytest tests/adversarial/ -q
+
   test-frontend:
+    name: Frontend Rule Tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          # frontend-tests import src/lib/*.ts directly via Node type
+          # stripping, which needs Node >= 22.6 (default-on in 23+).
+          node-version: "24"
       - run: npm ci
       - run: npm run typecheck
       - run: npm run test:frontend
       - run: npm run build
+
+  # Integration (tests/integration/) and e2e (tests/e2e/) run live against
+  # StudioNet with real consensus and fee-bearing transactions; they are
+  # run manually, not in CI:
+  #   gltest tests/integration/ -v -s --network studionet
+  #   gltest tests/e2e/ -v -s --network studionet
